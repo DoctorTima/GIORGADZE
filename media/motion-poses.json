@@ -1,0 +1,454 @@
+{
+  "project": "BMW G20 · DGC Interactive",
+  "source": "BMW_G20_DGC.blend / 03 | Drive-out",
+  "units": "meters, radians",
+  "webAxes": {
+    "up": "+Y",
+    "forward": "+Z",
+    "wheelAxis": "+X"
+  },
+  "rootNode": "G20_Vehicle",
+  "wheelNodes": [
+    "Wheel_FL",
+    "Wheel_FR",
+    "Wheel_RL",
+    "Wheel_RR"
+  ],
+  "brakeCalipers": [
+    "Caliper_FL",
+    "Caliper_FR",
+    "Caliper_RL",
+    "Caliper_RR"
+  ],
+  "rollingRadiusMeters": 0.3286,
+  "fps": 24,
+  "clipFrames": 103,
+  "leadHoldFrames": 6,
+  "motionSampleCount": 73,
+  "tailHoldFrames": 24,
+  "motionSamples": [
+    {
+      "sourceFrame": 150,
+      "forwardMeters": -0.0,
+      "wheelRadians": 0.0
+    },
+    {
+      "sourceFrame": 151,
+      "forwardMeters": 0.001376,
+      "wheelRadians": 0.004188
+    },
+    {
+      "sourceFrame": 152,
+      "forwardMeters": 0.005453,
+      "wheelRadians": 0.016594
+    },
+    {
+      "sourceFrame": 153,
+      "forwardMeters": 0.012153,
+      "wheelRadians": 0.036984
+    },
+    {
+      "sourceFrame": 154,
+      "forwardMeters": 0.021399,
+      "wheelRadians": 0.065122
+    },
+    {
+      "sourceFrame": 155,
+      "forwardMeters": 0.033115,
+      "wheelRadians": 0.100775
+    },
+    {
+      "sourceFrame": 156,
+      "forwardMeters": 0.047222,
+      "wheelRadians": 0.143707
+    },
+    {
+      "sourceFrame": 157,
+      "forwardMeters": 0.063645,
+      "wheelRadians": 0.193684
+    },
+    {
+      "sourceFrame": 158,
+      "forwardMeters": 0.082305,
+      "wheelRadians": 0.25047
+    },
+    {
+      "sourceFrame": 159,
+      "forwardMeters": 0.103125,
+      "wheelRadians": 0.313831
+    },
+    {
+      "sourceFrame": 160,
+      "forwardMeters": 0.126029,
+      "wheelRadians": 0.383533
+    },
+    {
+      "sourceFrame": 161,
+      "forwardMeters": 0.150939,
+      "wheelRadians": 0.459339
+    },
+    {
+      "sourceFrame": 162,
+      "forwardMeters": 0.177778,
+      "wheelRadians": 0.541016
+    },
+    {
+      "sourceFrame": 163,
+      "forwardMeters": 0.206469,
+      "wheelRadians": 0.628328
+    },
+    {
+      "sourceFrame": 164,
+      "forwardMeters": 0.236934,
+      "wheelRadians": 0.721041
+    },
+    {
+      "sourceFrame": 165,
+      "forwardMeters": 0.269097,
+      "wheelRadians": 0.81892
+    },
+    {
+      "sourceFrame": 166,
+      "forwardMeters": 0.302881,
+      "wheelRadians": 0.921731
+    },
+    {
+      "sourceFrame": 167,
+      "forwardMeters": 0.338207,
+      "wheelRadians": 1.029237
+    },
+    {
+      "sourceFrame": 168,
+      "forwardMeters": 0.375,
+      "wheelRadians": 1.141205
+    },
+    {
+      "sourceFrame": 169,
+      "forwardMeters": 0.413182,
+      "wheelRadians": 1.2574
+    },
+    {
+      "sourceFrame": 170,
+      "forwardMeters": 0.452675,
+      "wheelRadians": 1.377587
+    },
+    {
+      "sourceFrame": 171,
+      "forwardMeters": 0.493403,
+      "wheelRadians": 1.50153
+    },
+    {
+      "sourceFrame": 172,
+      "forwardMeters": 0.535288,
+      "wheelRadians": 1.628996
+    },
+    {
+      "sourceFrame": 173,
+      "forwardMeters": 0.578254,
+      "wheelRadians": 1.759749
+    },
+    {
+      "sourceFrame": 174,
+      "forwardMeters": 0.622222,
+      "wheelRadians": 1.893555
+    },
+    {
+      "sourceFrame": 175,
+      "forwardMeters": 0.667117,
+      "wheelRadians": 2.030179
+    },
+    {
+      "sourceFrame": 176,
+      "forwardMeters": 0.71286,
+      "wheelRadians": 2.169385
+    },
+    {
+      "sourceFrame": 177,
+      "forwardMeters": 0.759375,
+      "wheelRadians": 2.310941
+    },
+    {
+      "sourceFrame": 178,
+      "forwardMeters": 0.806584,
+      "wheelRadians": 2.454608
+    },
+    {
+      "sourceFrame": 179,
+      "forwardMeters": 0.854411,
+      "wheelRadians": 2.600156
+    },
+    {
+      "sourceFrame": 180,
+      "forwardMeters": 0.902778,
+      "wheelRadians": 2.747346
+    },
+    {
+      "sourceFrame": 181,
+      "forwardMeters": 0.951608,
+      "wheelRadians": 2.895945
+    },
+    {
+      "sourceFrame": 182,
+      "forwardMeters": 1.000823,
+      "wheelRadians": 3.045718
+    },
+    {
+      "sourceFrame": 183,
+      "forwardMeters": 1.050347,
+      "wheelRadians": 3.196431
+    },
+    {
+      "sourceFrame": 184,
+      "forwardMeters": 1.100103,
+      "wheelRadians": 3.347848
+    },
+    {
+      "sourceFrame": 185,
+      "forwardMeters": 1.150013,
+      "wheelRadians": 3.499735
+    },
+    {
+      "sourceFrame": 186,
+      "forwardMeters": 1.2,
+      "wheelRadians": 3.651856
+    },
+    {
+      "sourceFrame": 187,
+      "forwardMeters": 1.249987,
+      "wheelRadians": 3.803979
+    },
+    {
+      "sourceFrame": 188,
+      "forwardMeters": 1.299897,
+      "wheelRadians": 3.955865
+    },
+    {
+      "sourceFrame": 189,
+      "forwardMeters": 1.349653,
+      "wheelRadians": 4.107282
+    },
+    {
+      "sourceFrame": 190,
+      "forwardMeters": 1.399177,
+      "wheelRadians": 4.257995
+    },
+    {
+      "sourceFrame": 191,
+      "forwardMeters": 1.448392,
+      "wheelRadians": 4.407767
+    },
+    {
+      "sourceFrame": 192,
+      "forwardMeters": 1.497222,
+      "wheelRadians": 4.556367
+    },
+    {
+      "sourceFrame": 193,
+      "forwardMeters": 1.545589,
+      "wheelRadians": 4.703558
+    },
+    {
+      "sourceFrame": 194,
+      "forwardMeters": 1.593416,
+      "wheelRadians": 4.849104
+    },
+    {
+      "sourceFrame": 195,
+      "forwardMeters": 1.640625,
+      "wheelRadians": 4.992773
+    },
+    {
+      "sourceFrame": 196,
+      "forwardMeters": 1.68714,
+      "wheelRadians": 5.134327
+    },
+    {
+      "sourceFrame": 197,
+      "forwardMeters": 1.732883,
+      "wheelRadians": 5.273534
+    },
+    {
+      "sourceFrame": 198,
+      "forwardMeters": 1.777778,
+      "wheelRadians": 5.410158
+    },
+    {
+      "sourceFrame": 199,
+      "forwardMeters": 1.821746,
+      "wheelRadians": 5.543964
+    },
+    {
+      "sourceFrame": 200,
+      "forwardMeters": 1.864712,
+      "wheelRadians": 5.674716
+    },
+    {
+      "sourceFrame": 201,
+      "forwardMeters": 1.906597,
+      "wheelRadians": 5.802184
+    },
+    {
+      "sourceFrame": 202,
+      "forwardMeters": 1.947325,
+      "wheelRadians": 5.926126
+    },
+    {
+      "sourceFrame": 203,
+      "forwardMeters": 1.986819,
+      "wheelRadians": 6.046313
+    },
+    {
+      "sourceFrame": 204,
+      "forwardMeters": 2.025,
+      "wheelRadians": 6.162508
+    },
+    {
+      "sourceFrame": 205,
+      "forwardMeters": 2.061793,
+      "wheelRadians": 6.274476
+    },
+    {
+      "sourceFrame": 206,
+      "forwardMeters": 2.097119,
+      "wheelRadians": 6.381981
+    },
+    {
+      "sourceFrame": 207,
+      "forwardMeters": 2.130903,
+      "wheelRadians": 6.484794
+    },
+    {
+      "sourceFrame": 208,
+      "forwardMeters": 2.163066,
+      "wheelRadians": 6.582673
+    },
+    {
+      "sourceFrame": 209,
+      "forwardMeters": 2.193532,
+      "wheelRadians": 6.675385
+    },
+    {
+      "sourceFrame": 210,
+      "forwardMeters": 2.222222,
+      "wheelRadians": 6.762697
+    },
+    {
+      "sourceFrame": 211,
+      "forwardMeters": 2.249061,
+      "wheelRadians": 6.844374
+    },
+    {
+      "sourceFrame": 212,
+      "forwardMeters": 2.273971,
+      "wheelRadians": 6.92018
+    },
+    {
+      "sourceFrame": 213,
+      "forwardMeters": 2.296875,
+      "wheelRadians": 6.989882
+    },
+    {
+      "sourceFrame": 214,
+      "forwardMeters": 2.317695,
+      "wheelRadians": 7.053242
+    },
+    {
+      "sourceFrame": 215,
+      "forwardMeters": 2.336355,
+      "wheelRadians": 7.110029
+    },
+    {
+      "sourceFrame": 216,
+      "forwardMeters": 2.352778,
+      "wheelRadians": 7.160005
+    },
+    {
+      "sourceFrame": 217,
+      "forwardMeters": 2.366886,
+      "wheelRadians": 7.202939
+    },
+    {
+      "sourceFrame": 218,
+      "forwardMeters": 2.378601,
+      "wheelRadians": 7.238591
+    },
+    {
+      "sourceFrame": 219,
+      "forwardMeters": 2.387847,
+      "wheelRadians": 7.266728
+    },
+    {
+      "sourceFrame": 220,
+      "forwardMeters": 2.394547,
+      "wheelRadians": 7.287119
+    },
+    {
+      "sourceFrame": 221,
+      "forwardMeters": 2.398624,
+      "wheelRadians": 7.299525
+    },
+    {
+      "sourceFrame": 222,
+      "forwardMeters": 2.4,
+      "wheelRadians": 7.303713
+    }
+  ],
+  "cameraInVehicleCoordinates": {
+    "wide": {
+      "first": {
+        "eye": [
+          -6.2,
+          2.02,
+          8.5
+        ],
+        "target": [
+          0,
+          0.68,
+          0.9
+        ],
+        "verticalFov": 21.2393
+      },
+      "last": {
+        "eye": [
+          -6.2,
+          2.02,
+          6.772
+        ],
+        "target": [
+          0,
+          0.68,
+          -0.228
+        ],
+        "verticalFov": 21.2393
+      }
+    },
+    "portrait": {
+      "first": {
+        "eye": [
+          -4.8,
+          2.04,
+          8.55
+        ],
+        "target": [
+          0,
+          0.68,
+          0.55
+        ],
+        "verticalFov": 48.9753
+      },
+      "last": {
+        "eye": [
+          -4.8,
+          2.04,
+          7.422
+        ],
+        "target": [
+          0,
+          0.68,
+          0.43
+        ],
+        "verticalFov": 48.9753
+      }
+    }
+  }
+}
