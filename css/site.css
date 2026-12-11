@@ -738,16 +738,11 @@ body[data-page]:not([data-page=home]) .mast{background:rgba(236,238,237,.96)}
 }
 @media(prefers-reduced-motion:reduce){.dock .btn{transition:none}}
 
-/* GitHub Pages: строка прототипа в шапке и AR на первом экране */
-:root{--proto:28px;--head:96px}
-@media(max-width:420px){:root{--head:88px}}
-@media(orientation:landscape) and (max-height:520px){:root{--head:84px}}
-.mast-row{min-height:calc(var(--head) - var(--proto))}
-.proto-line{height:var(--proto);background:var(--graphite);color:#DDE2E5;font-size:12.5px;line-height:1}
-.proto-row{display:flex;align-items:center;justify-content:space-between;gap:16px;height:100%}
-.proto-row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.proto-row a{color:var(--lime);text-decoration:none;flex:none;font-weight:600}
-@media(max-width:560px){.proto-row a{display:none}.proto-line{font-size:11.5px}}
+/* GitHub Pages: AR на первом экране, подвал в одну колонку, статусы отчёта до осмотра */
+.foot-grid{grid-template-columns:minmax(0,52ch)}
+.st.wait{color:var(--mute);font-weight:400}
+.st.wait::before{background:none}
+.logic-more{margin-top:14px}
 .ar-cta{margin-top:14px}
 .hero .ar-cta{animation:fade .9s var(--ease) .4s both}
 .ar-link{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:700;color:var(--graphite);text-decoration:none;background:linear-gradient(var(--lime),var(--lime)) 0 calc(100% - 6px)/100% 3px no-repeat}

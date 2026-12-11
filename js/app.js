@@ -345,7 +345,7 @@ checkForm.addEventListener('submit', ev => {
   const lines = ['Константин, здравствуйте. Хочу проверить автомобиль перед покупкой.'];
   if (link) lines.push('Объявление: ' + link);
   lines.push('Главный вопрос: ' + topic + (/[?.!]$/.test(topic) ? '' : '.'));
-  if (sel.value.startsWith('point:')) lines.push('Смотрел этот пункт в примере осмотра BMW G20 на вашем сайте.');
+  if (sel.value.startsWith('point:')) lines.push('Смотрел этот пункт в осмотре BMW G20 на вашем сайте.');
   if (checkFrom === 'cn') lines.push('Вопрос появился после разбора «Что нашли?».');
   if (checkFrom === 'po') lines.push('Вопрос появился после разбора «Почему отказались?».');
   if (note) lines.push('Ещё важно: ' + note);
@@ -540,7 +540,7 @@ function setupArticles() {
     inspect: 'Уточним объём осмотра, доступ к автомобилю и возможность сверить документы на месте.',
     wait: 'Если подтверждения не удаётся получить в нужный срок, можно продолжить поиск. Отсутствие документов фиксируется как открытый вопрос.'
   };
-  choiceGroup('po', v => { answer(q('#po-answer'), [p(po[v], 'comment'), p('Причину отказа в реальном кейсе публикуем только после сверки с Константином.', 'fine')]); state.po = v; save(); track('article_choice', { form: 'po:' + v }); });
+  choiceGroup('po', v => { answer(q('#po-answer'), [p(po[v], 'comment')]); state.po = v; save(); track('article_choice', { form: 'po:' + v }); });
 
   const dp = {
     city: { t: 'Для города важнее оснащение, которым пользуетесь каждый день, и его исправность.', qs: ['Какие из нужных опций проверены в работе? Попросите видео: камера, датчики парковки, подогрев.', 'Когда и на каком пробеге было последнее обслуживание? Сверьте с пробегом в объявлении.'] },
@@ -581,7 +581,7 @@ function renderLog() {
   host.replaceChildren(...state.log.map(r => { const li = document.createElement('li'); const t = document.createElement('time'); t.textContent = r.t; li.append(t, (NAMES[r.e] || r.e) + (r.p ? ', ' + r.p : '') + (r.f ? ', ' + r.f : '')); return li; }));
 }
 function renderMock() {
-  q('#mock-draft').textContent = state.lastDraft || 'Константин, здравствуйте. Хочу проверить автомобиль перед покупкой.\nОбъявление: https://…\nГлавный вопрос: Охлаждение.\nСмотрел этот пункт в примере осмотра BMW G20 на вашем сайте.';
+  q('#mock-draft').textContent = state.lastDraft || 'Константин, здравствуйте. Хочу проверить автомобиль перед покупкой.\nОбъявление: https://…\nГлавный вопрос: Охлаждение.\nСмотрел этот пункт в осмотре BMW G20 на вашем сайте.';
 }
 const campVideo = q('#camp-video');
 for (const b of qa('.chapters button')) b.addEventListener('click', () => { campVideo.currentTime = Number(b.dataset.t); campVideo.play().catch(() => {}); });

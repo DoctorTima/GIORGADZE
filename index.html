@@ -26,7 +26,6 @@
 -->
 <a class="skip" href="#main">К содержанию</a>
 <header class="mast">
-  <div class="proto-line"><div class="wrap proto-row"><span>Прототип DGC Interactive для Константина Гиоргадзе. Не официальный сайт: тексты и BMW — пример</span><a href="https://dgc-interactive.com">dgc-interactive.com</a></div></div>
   <div class="wrap mast-row">
     <a class="brand" href="#" data-home aria-label="Константин Гиоргадзе, автоподбор в Грузии. На главную">
       <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 2.5v5M16 24.5v5M2.5 16h5M24.5 16h5" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="16" r="3.2" class="mark-dot"/></svg>
@@ -126,9 +125,8 @@
     <div class="sec-top">
       <h2 class="display h2" id="osmotr-title" tabindex="-1">Как мы осматриваем машину</h2>
       <div class="car-id">
-        <p class="status">Пример осмотра</p>
         <p class="car-name">BMW 3 серии G20</p>
-        <p class="car-sub">Технический пример: 330i Sedan, США, 2019. VIN, пробег и рынок уточняются по вашему объявлению.</p>
+        <p class="car-sub">330i Sedan, США, 2019</p>
       </div>
     </div>
     <div class="inspect-grid">
@@ -162,7 +160,6 @@
           <div id="ar-tools">
             <button class="btn-link" type="button" id="ar" hidden>Посмотреть в AR</button>
             <a class="btn-link" id="quicklook" rel="ar" hidden><img alt="" width="1" height="1" src="media/studio-front.webp"><span>Открыть в AR</span></a>
-            <span class="fine" id="ar-note" hidden>AR открывается на iPhone, iPad и Android с поддержкой AR</span>
           </div>
         </div>
       </div>
@@ -174,7 +171,7 @@
         </div>
         <div id="points" class="points" role="group" aria-label="Пункт осмотра"></div>
         <article id="note" aria-live="polite">
-          <p class="kicker-s"><span id="note-kicker">Кузов, пункт 1 из 3</span><span class="status">Пример осмотра</span></p>
+          <p class="kicker-s"><span id="note-kicker">Кузов, пункт 1 из 3</span></p>
           <h3 id="note-title">Выберите узел автомобиля</h3>
           <p class="body" id="note-body">В карточке видно, что проверит эксперт и какие материалы попросить у продавца.</p>
           <p class="hidden-note" id="note-hidden" hidden></p>
@@ -184,7 +181,6 @@
         </article>
         <div class="lead-box">
           <button class="btn btn-primary" type="button" id="lead">Проверить объявление</button>
-          <p class="fine" id="lead-context">Выбранный пункт попадёт в сообщение Константину.</p>
         </div>
       </div>
     </div>
@@ -205,7 +201,6 @@
       <figure class="draft-sheet" aria-labelledby="draft-sheet-t">
         <p class="ds-head"><span id="draft-sheet-t">Черновик сообщения</span><span>Кому: @giorgadze_k</span></p>
         <p class="ds-body">Константин, здравствуйте. Хочу проверить автомобиль перед покупкой.<br>Объявление: <span class="slot">ссылка на ваше объявление</span><br>Главный вопрос: охлаждение.</p>
-        <p class="ds-foot">Сайт собирает текст по вашим ответам. Отправляете его вы, из своего Telegram.</p>
       </figure>
     </div>
     <ol class="route" aria-label="Как проходит проверка">
@@ -260,7 +255,7 @@
     <form class="cfg" id="pick-form" novalidate aria-labelledby="cfg-title">
       <div class="cfg-stage" id="cfg-stage">
         <div class="cfg-head">
-          <p class="cfg-kicker">Пример запроса</p>
+          <p class="cfg-kicker">Ваш запрос</p>
           <h3 class="cfg-model" id="cfg-title">BMW 3 серии <span>G20</span></h3>
           <p class="cfg-note">Седан, 2019–2022 модельные годы. Ищете другую марку? Впишите её в «Что ещё важно», запрос соберём так же.</p>
         </div>
@@ -348,12 +343,11 @@
           <datalist id="countries"><option value="Грузия"><option value="Армения"><option value="Казахстан"><option value="Россия"></datalist></div>
         <div class="field"><label for="pk-note">Что ещё важно</label><textarea id="pk-note" name="note" maxlength="800" rows="3" placeholder="Опции, салон, другая марка и модель"></textarea></div>
         <p class="err" id="pk-err" hidden>Укажите бюджет, чтобы мы понимали рамки.</p>
-        <div class="form-actions"><button class="btn btn-primary" type="submit">Подготовить сообщение</button><span class="fine">Сайт соберёт текст для Telegram, отправку решаете вы.</span></div>
+        <div class="form-actions"><button class="btn btn-primary" type="submit">Подготовить сообщение</button></div>
         <div class="draft" data-draft hidden></div>
       </div>
     </form>
     <div class="logic logic-wide" aria-labelledby="logic-title">
-      <p class="status">Пример разбора</p>
       <h3 id="logic-title">Как выглядит выбор из двух машин</h3>
       <p class="logic-q"><b>Запрос.</b> Седан для города и трассы, автомат. Бюджет и страна получения берутся из конфигуратора.</p>
       <div class="variants">
@@ -369,7 +363,7 @@
         </div>
       </div>
       <p class="logic-a"><b>Аргумент.</b> Сравниваем, что подтверждено осмотром и бумагами, а что придётся проверять или делать после покупки. Выбор остаётся за вами.</p>
-      <p class="fine">Реальные объявления, суммы и итог появляются в работе с конкретным клиентом. <a href="#doplata">Разбор «Стоит ли доплачивать?»</a></p>
+      <p class="logic-more"><a class="btn-link" href="#doplata">Разбор «Стоит ли доплачивать?»</a></p>
     </div>
   </div>
 </section>
@@ -536,7 +530,7 @@
     </div>
     <div class="report-sheet">
       <dl class="sheet-head">
-        <div><dt>Автомобиль</dt><dd>BMW 3 серии G20, учебный пример</dd></div>
+        <div><dt>Автомобиль</dt><dd>BMW 3 серии G20</dd></div>
         <div><dt>VIN</dt><dd class="empty">заполняется по документам</dd></div>
         <div><dt>Рынок и двигатель</dt><dd class="empty">уточняются по VIN</dd></div>
         <div><dt>Объявление</dt><dd class="empty">ссылка покупателя</dd></div>
@@ -546,14 +540,14 @@
       <table class="stack">
         <thead><tr><th scope="col">Узел</th><th scope="col">Что проверяем</th><th scope="col">Чем подтверждаем</th><th scope="col">Статус</th></tr></thead>
         <tbody>
-          <tr><td data-l="Узел">Передняя часть</td><td data-l="Проверяем">Зазоры капота и крыльев с двух сторон</td><td data-l="Подтверждаем">Симметричные кадры, замеры</td><td data-l="Статус"><span class="st">Пример осмотра</span></td></tr>
-          <tr><td data-l="Узел">Дверные проёмы</td><td data-l="Проверяем">Границы окраски, крепёж, уплотнители</td><td data-l="Подтверждаем">Крупные планы с обеих сторон</td><td data-l="Статус"><span class="st">Пример осмотра</span></td></tr>
-          <tr><td data-l="Узел">Охлаждение</td><td data-l="Проверяем">Следы жидкости, история доливок</td><td data-l="Подтверждаем">Фото участка с датой, проверка герметичности</td><td data-l="Статус"><span class="st">Пример осмотра</span></td></tr>
-          <tr><td data-l="Узел">Уровень масла</td><td data-l="Проверяем">Свежий электронный замер</td><td data-l="Подтверждаем">Снимок экрана iDrive, пробег</td><td data-l="Статус"><span class="st">Пример осмотра</span></td></tr>
-          <tr><td data-l="Узел">История</td><td data-l="Проверяем">VIN, заказ-наряды, пробег по датам</td><td data-l="Подтверждаем">Документы с VIN</td><td data-l="Статус"><span class="st">Пример осмотра</span></td></tr>
+          <tr><td data-l="Узел">Передняя часть</td><td data-l="Проверяем">Зазоры капота и крыльев с двух сторон</td><td data-l="Подтверждаем">Симметричные кадры, замеры</td><td data-l="Статус"><span class="st wait">после осмотра</span></td></tr>
+          <tr><td data-l="Узел">Дверные проёмы</td><td data-l="Проверяем">Границы окраски, крепёж, уплотнители</td><td data-l="Подтверждаем">Крупные планы с обеих сторон</td><td data-l="Статус"><span class="st wait">после осмотра</span></td></tr>
+          <tr><td data-l="Узел">Охлаждение</td><td data-l="Проверяем">Следы жидкости, история доливок</td><td data-l="Подтверждаем">Фото участка с датой, проверка герметичности</td><td data-l="Статус"><span class="st wait">после осмотра</span></td></tr>
+          <tr><td data-l="Узел">Уровень масла</td><td data-l="Проверяем">Свежий электронный замер</td><td data-l="Подтверждаем">Снимок экрана iDrive, пробег</td><td data-l="Статус"><span class="st wait">после осмотра</span></td></tr>
+          <tr><td data-l="Узел">История</td><td data-l="Проверяем">VIN, заказ-наряды, пробег по датам</td><td data-l="Подтверждаем">Документы с VIN</td><td data-l="Статус"><span class="st wait">после осмотра</span></td></tr>
         </tbody>
       </table>
-      <div class="legend-st"><span>В реальном отчёте у каждого пункта есть источник и дата:</span><b>Проверено</b><b>Требует внимания</b><b>Данных пока нет</b></div>
+      <div class="legend-st"><span>У каждого пункта источник и дата. Статусы:</span><b>Проверено</b><b>Требует внимания</b><b>Данных пока нет</b></div>
       <p class="verdict">Вывод специалиста появится в отчёте по конкретной машине.</p>
     </div>
   </div>
@@ -563,10 +557,9 @@
 <!-- ============ article: Что нашли? ============ -->
 <article class="article" data-view="chto-nashli" hidden aria-labelledby="cn-title">
   <a class="back" href="#razbory">Все разборы</a>
-  <p class="status">Пример разбора</p>
   <h1 class="display" id="cn-title" tabindex="-1">Что нашли?</h1>
   <p class="cover-q">На фото всё хорошо. Что вы проверите под капотом?</p>
-  <figure><img src="media/engine-bay.webp" alt="Моторный отсек BMW G20 с открытым капотом" width="1080" height="750" loading="lazy"><figcaption>Моторный отсек демонстрационной BMW G20. Рендер 3D-модели, не фото конкретной машины.</figcaption></figure>
+  <figure><img src="media/engine-bay.webp" alt="Моторный отсек BMW G20 с открытым капотом" width="1080" height="750" loading="lazy"></figure>
   <p class="body">На общем плане видны чистый кузов и аккуратный салон. Откроем капот и выберем первый вопрос продавцу. На примере BMW 330i покажем, что может подтвердить ответ.</p>
   <section class="step" aria-labelledby="cn-s1">
     <h2 id="cn-s1">Какой вопрос зададите первым?</h2>
@@ -599,10 +592,8 @@
 <!-- ============ article: Почему отказались? ============ -->
 <article class="article" data-view="pochemu-otkazalis" hidden aria-labelledby="po-title">
   <a class="back" href="#razbory">Все разборы</a>
-  <p class="status">Пример разбора</p>
   <h1 class="display" id="po-title" tabindex="-1">Почему отказались?</h1>
   <p class="cover-q">Сделка завтра, документов об обслуживании пока нет.</p>
-  <p class="body">Учебная история. В ней нет VIN, цены, реального отказа клиента и заявления о дефекте.</p>
   <section class="step" aria-labelledby="po-s1">
     <h2 id="po-s1">Продавец готов прислать документы вечером и просит аванс сейчас. Какой шаг выбираете?</h2>
     <div class="choices" role="group" aria-label="Ваш шаг" data-choices="po">
@@ -625,14 +616,12 @@
 <!-- ============ article: Стоит ли доплачивать? ============ -->
 <article class="article" data-view="doplata" hidden aria-labelledby="dp-title">
   <a class="back" href="#razbory">Все разборы</a>
-  <p class="status">Пример разбора</p>
   <h1 class="display" id="dp-title" tabindex="-1">Стоит ли доплачивать?</h1>
   <p class="cover-q">Одна 3 серия с подтверждённым обслуживанием, другая с опциями, которые вам нравятся. На что потратить разницу?</p>
   <div class="twin">
     <div><b>История обслуживания</b><p>Заказ-наряды с VIN, датой и пробегом. Видно, что делали и когда.</p></div>
     <div><b>Нужное оснащение</b><p>Опции, которыми вы будете пользоваться каждый день. Их работу проверяют на месте.</p></div>
   </div>
-  <p class="fine gap-s">Суммы и комплектации реальных объявлений появятся, когда вы их пришлёте.</p>
   <section class="step" aria-labelledby="dp-s1">
     <h2 id="dp-s1">Что для вас главное?</h2>
     <div class="choices" role="group" aria-label="Приоритет" data-choices="dp">
@@ -768,22 +757,7 @@
         <p>Автоподбор и проверка автомобилей в Грузии, машины из США под заказ, сопровождение переоформления.</p>
         <p>Канал с осмотрами: <a href="https://t.me/autogeorgiausa">t.me/autogeorgiausa</a></p>
       </div>
-      <div>
-        <p class="foot-h">Об этом сайте</p>
-        <p>Прототип DGC Interactive для Константина Гиоргадзе, не официальный сайт. BMW здесь учебный пример: геометрия 3D-модели показывает зоны осмотра, а не состояние конкретной машины.</p>
-        <p><a href="#kampaniya">Показ рекламной кампании</a></p>
-      </div>
-      <div>
-        <details><summary>Авторы и лицензии</summary>
-          <ul>
-            <li>Модель: canaquino, «BMW 3 Series G20 (2019)», <a href="https://sketchfab.com/3d-models/bmw-3-series-g20-2019-d696275f625b4e41a4f73d16ceacc8fc">исходник</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Адаптация <a href="https://bumwerk.ru/remont-bmw/g20">BUMWERK</a>. Геометрия дверей, материалы, анимация, рендеры и AR: DGC Interactive.</li>
-            <li>Окружения Blender: Greg Zaal, Poly Haven, CC0.</li>
-            <li>Заголовки: Handjet, Rosetta (David Březina), SIL OFL 1.1. Текст: Sofia Sans, Lettersoup, SIL OFL 1.1.</li>
-            <li>Three.js, meshoptimizer, fflate: MIT.</li>
-            <li>Технические пояснения: открытые документы BMW, ссылки в карточках осмотра.</li>
-          </ul>
-        </details>
-      </div>
+      <!-- Авторы и лицензии: CREDITS.md. Модель BMW 3 Series G20 (2019): canaquino, Sketchfab, CC BY 4.0 -->
     </div>
   </div>
 </footer>
@@ -805,7 +779,6 @@
 
 <template id="draft-tpl">
   <h3>Сообщение Константину</h3>
-  <p class="fine">Текст можно поправить. Отправка произойдёт только в вашем Telegram, когда вы сами нажмёте «Отправить».</p>
   <label class="vh" data-for-draft>Текст сообщения</label>
   <textarea data-draft-text rows="7"></textarea>
   <div class="form-actions">
@@ -813,7 +786,6 @@
     <button class="btn-link" type="button" data-copy>Скопировать текст</button>
     <span class="copy-state" data-copy-state role="status"></span>
   </div>
-  <p class="fine">Получатель: @giorgadze_k</p>
 </template>
 
 <script type="module" src="js/app.js"></script>

@@ -54,7 +54,7 @@ export function initInspection(db, hooks) {
       for (const k of point.sources) { const [name, url] = db.sources[k]; const a = el('a', name); a.href = url; a.target = '_blank'; a.rel = 'noopener'; d.append(a); }
       extra.append(d);
     }
-    q('#lead-context').textContent = 'В сообщение попадёт пункт «' + point.label + '».';
+    (q('#lead-context') || {}).textContent = 'В сообщение попадёт пункт «' + point.label + '».';
   }
 
   function choose(id, moveCamera = true, fromUser = false) {
@@ -99,7 +99,7 @@ export function initInspection(db, hooks) {
     if (appleAR && assets.arBase) {
       ql.href = assets.arBase + 'BMW_G20_AR' + (shade === 'blue' ? '' : '_' + shade) + '.usdz'; ql.hidden = false;
     } else if (appleAR || isXR || (assets.androidSceneUrl && /Android/i.test(navigator.userAgent))) btn.hidden = false;
-    q('#ar-note').hidden = !(ql.hidden && btn.hidden);
+    (q('#ar-note') || {}).hidden = !(ql.hidden && btn.hidden);
   }
   function failure() {
     lost = true; studio = null; pending = null; qa('#markers button').forEach(b => { b.hidden = true; });

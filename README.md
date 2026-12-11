@@ -20,4 +20,4 @@
 
 ## Авторы и лицензии
 
-Модель: canaquino, «BMW 3 Series G20 (2019)», CC BY 4.0, адаптация BUMWERK. Геометрия дверей, материалы, анимация, рендеры и AR: DGC Interactive. Шрифты Handjet и Sofia Sans — SIL OFL. Подробно в `DEPENDENCY_LICENSES.txt` и в подвале сайта.
+Модель: canaquino, «BMW 3 Series G20 (2019)», CC BY 4.0, адаптация BUMWERK. Геометрия дверей, материалы, анимация, рендеры и AR: DGC Interactive. Шрифты Handjet и Sofia Sans — SIL OFL. Подробно в `CREDITS.md` и `DEPENDENCY_LICENSES.txt`.
