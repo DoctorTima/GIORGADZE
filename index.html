@@ -16,6 +16,9 @@
 <link rel="preload" href="fonts/handjet-cyrillic-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/sofia-sans-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<!-- Правило студии: в Telegram шапка не закреплена, а остаётся в начале страницы (иначе текст вылезает над ней). В рамке на Тильде не действует. -->
+<script>if(window.top===window.self&&(window.TelegramWebviewProxy||/Telegram/i.test(navigator.userAgent)))document.documentElement.classList.add('in-tg')</script>
+<style>html.in-tg{scroll-padding-top:0}html.in-tg .mast{position:relative;top:auto}</style>
 </head>
 <body>
 <!--
